@@ -1,6 +1,6 @@
 {
   "name": "korean-driver-license-check",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "운전면허 보유 상태, 7년 무사고, 기납 과태료·범칙금, 운전경력증명을 본인 승인으로 받아오는 Node.js 라이브러리 | Fetch Korean driver license status, accident-free record, fines and driving career certificates.",
   "keywords": [
     "korean",
