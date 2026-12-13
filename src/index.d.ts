@@ -150,7 +150,7 @@ export interface RequestPkgTrafficAccidentCheckInput {
 	carNumber: string;
 	/** 차량 소유자명. 법인차는 법인명(예: 주식회사 에이픽)을 씁니다. (주)·주식회사·띄어쓰기 표기가 달라도 자동으로 변형해 대조합니다. 소유자 주민(법인)등록번호는 입력하지 않습니다. */
 	ownerName: string;
-	/** 응답 형식. j on=등록원부를 파싱한 차량정보(기본)·pdf=원본 PDF(ba e64)·both=둘 다 */
+	/** 응답 형식. json=등록원부를 파싱한 차량정보(기본)·pdf=원본 PDF(base64)·both=둘 다 */
 	format?: string;
 	/** 소유자 주민등록번호 공개 여부. 공개·비공개·비공개(주민번호)·비공개(사용본거지). 기본 비공개(주민번호) */
 	privacy?: string;
